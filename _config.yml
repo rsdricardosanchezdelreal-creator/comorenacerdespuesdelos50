@@ -1,0 +1,61 @@
+# ============================================
+# CONFIGURACIÓN DE TU WEB
+# Renacer a los 50 - Plataforma de Lectura
+# ============================================
+
+# ----- INFORMACIÓN PRINCIPAL -----
+title: "Renacer a los 50"
+description: "Transforma tu vida después de los 50 años mediante el poder de la lectura"
+url: "https://comorenacerdespuesdelos50.com"
+baseurl: ""
+
+# ----- AUTOR -----
+author:
+  name: "Tu Nombre Completo"
+  email: "tuemail@ejemplo.com"
+  picture: "/assets/images/autor.jpg"
+
+# ----- TEMA Y COLORES (Verde agua / Azul cielo) -----
+remote_theme: "mmistakes/jekyll-theme-basically-basic"
+skin: "sea"
+
+# ----- IDIOMA -----
+locale: es-ES
+lang: es
+
+# ----- LOGO -----
+logo: "/assets/images/logo-libro.png"
+
+# ----- MENÚ DE NAVEGACIÓN -----
+navigation:
+  - title: "🏠 Inicio"
+    url: /
+  - title: "📖 Sobre el Proyecto"
+    url: /sobre/
+  - title: "📚 Libros Recomendados"
+    url: /recomendados/
+  - title: "✍️ Mis Libros"
+    url: /mis-libros/
+  - title: "👥 Comunidad"
+    url: /comunidad/
+  - title: "❤️ Donar"
+    url: /donar/
+
+# ----- PLUGINS (FUNCIONALIDADES) -----
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-paginate
+
+# ----- CONFIGURACIÓN DE PÁGINAS -----
+permalink: pretty
+paginate: 5
+paginate_path: "/pagina/:num/"
+
+# ----- ARCHIVOS QUE NO SE MUESTRAN -----
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
